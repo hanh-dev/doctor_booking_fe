@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+*{
+    font-family: Outfit
+}
+
+.active hr{
+    @apply block;
+}
+
+.hidden{
+    display: none;
+}
+
+.relative:hover .absolute {
+    display: flex !important;
+}
+
+::-webkit-scrollbar{
+    @apply hidden;
+}
